@@ -1,0 +1,81 @@
+topic,rank,word,tf,df,idf,tfidf
+Adaptation,1,basically,4,1,3.0,12.0
+Adaptation,2,mr,4,1,3.0,12.0
+Adaptation,3,remake,27,6,0.415,11.206
+Adaptation,4,remakes,11,4,1.0,11.0
+Adaptation,5,disney,26,6,0.415,10.791
+Adaptation,6,came,5,2,2.0,10.0
+Adaptation,7,point,5,2,2.0,10.0
+Adaptation,8,because,9,4,1.0,9.0
+Adaptation,9,general,3,1,3.0,9.0
+Adaptation,10,immediately,3,1,3.0,9.0
+Box office,1,box,19,4,1.0,19.0
+Box office,2,office,19,4,1.0,19.0
+Box office,3,million,11,3,1.415,15.5654
+Box office,4,billion,5,1,3.0,15.0
+Box office,5,domestic,4,1,3.0,12.0
+Box office,6,opened,4,1,3.0,12.0
+Box office,7,worldwide,4,1,3.0,12.0
+Box office,8,opening,10,4,1.0,10.0
+Box office,9,american,3,1,3.0,9.0
+Box office,10,endgame,3,1,3.0,9.0
+Cast,1,holland,10,4,1.0,10.0
+Cast,2,tom,10,4,1.0,10.0
+Cast,3,pattinson,3,1,3.0,9.0
+Cast,4,adams,4,2,2.0,8.0
+Cast,5,sadie,4,2,2.0,8.0
+Cast,6,tui,4,2,2.0,8.0
+Cast,7,bernthal,2,1,3.0,6.0
+Cast,8,casting,3,2,2.0,6.0
+Cast,9,frankie,3,2,2.0,6.0
+Cast,10,image,2,1,3.0,6.0
+Not about the film,1,podcast,2,1,3.0,6.0
+Not about the film,2,sale,2,1,3.0,6.0
+Not about the film,3,signings,2,1,3.0,6.0
+Not about the film,4,snapvault,2,1,3.0,6.0
+Not about the film,5,wave,2,1,3.0,6.0
+Not about the film,6,win,2,1,3.0,6.0
+Not about the film,7,show,3,3,1.415,4.2451
+Not about the film,8,form,2,2,2.0,4.0
+Not about the film,9,post,4,4,1.0,4.0
+Not about the film,10,tv,2,2,2.0,4.0
+Release and promotion,1,ready,4,1,3.0,12.0
+Release and promotion,2,excited,5,2,2.0,10.0
+Release and promotion,3,omg,4,2,2.0,8.0
+Release and promotion,4,alongside,2,1,3.0,6.0
+Release and promotion,5,caesars,2,1,3.0,6.0
+Release and promotion,6,fantasy,2,1,3.0,6.0
+Release and promotion,7,hospital,2,1,3.0,6.0
+Release and promotion,8,interview,2,1,3.0,6.0
+Release and promotion,9,lego,2,1,3.0,6.0
+Release and promotion,10,mark,2,1,3.0,6.0
+Story and craft,1,storytelling,5,1,3.0,15.0
+Story and craft,2,because,12,4,1.0,12.0
+Story and craft,3,main,4,1,3.0,12.0
+Story and craft,4,point,5,2,2.0,10.0
+Story and craft,5,act,3,1,3.0,9.0
+Story and craft,6,linear,3,1,3.0,9.0
+Story and craft,7,non,3,1,3.0,9.0
+Story and craft,8,plot,3,1,3.0,9.0
+Story and craft,9,sound,3,1,3.0,9.0
+Story and craft,10,long,4,2,2.0,8.0
+Verdict,1,definitely,6,1,3.0,18.0
+Verdict,2,good,33,6,0.415,13.6962
+Verdict,3,amazing,9,3,1.415,12.7353
+Verdict,4,reviews,5,2,2.0,10.0
+Verdict,5,loved,13,5,0.6781,8.8149
+Verdict,6,spidey,6,3,1.415,8.4902
+Verdict,7,extremely,4,2,2.0,8.0
+Verdict,8,performances,4,2,2.0,8.0
+Verdict,9,dir,5,3,1.415,7.0752
+Verdict,10,home,5,3,1.415,7.0752
+Viewing experience,1,previews,3,1,3.0,9.0
+Viewing experience,2,sitting,2,1,3.0,6.0
+Viewing experience,3,sorry,2,1,3.0,6.0
+Viewing experience,4,40hrs,1,1,3.0,3.0
+Viewing experience,5,ache,1,1,3.0,3.0
+Viewing experience,6,ads,1,1,3.0,3.0
+Viewing experience,7,breaking,1,1,3.0,3.0
+Viewing experience,8,charybdis,1,1,3.0,3.0
+Viewing experience,9,christoper,1,1,3.0,3.0
+Viewing experience,10,cineworld,1,1,3.0,3.0

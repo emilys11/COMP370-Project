@@ -1,0 +1,25 @@
+movie,topic,post_count,total_engagement,mean_engagement,median_engagement,max_engagement
+moana,Adaptation,65,253,3.89,2.0,44
+moana,Box office,24,421,17.54,1.0,226
+moana,Cast,11,42,3.82,1.0,15
+moana,Not about the film,11,36,3.27,1.0,17
+moana,Release and promotion,17,61,3.59,3.0,13
+moana,Story and craft,13,170,13.08,1.0,134
+moana,Verdict,24,466,19.42,4.0,376
+moana,Viewing experience,2,9,4.5,4.5,9
+odyssey,Adaptation,28,263,9.39,1.0,130
+odyssey,Box office,6,52,8.67,3.5,34
+odyssey,Cast,8,15,1.88,1.0,5
+odyssey,Not about the film,11,603,54.82,2.0,463
+odyssey,Release and promotion,22,91,4.14,3.0,14
+odyssey,Story and craft,49,430,8.78,2.0,153
+odyssey,Verdict,32,209,6.53,2.0,69
+odyssey,Viewing experience,11,69,6.27,5.0,14
+spiderman_bnd,Adaptation,3,9,3.0,3.0,4
+spiderman_bnd,Box office,13,693,53.31,1.0,515
+spiderman_bnd,Cast,17,42,2.47,2.0,7
+spiderman_bnd,Not about the film,14,101,7.21,3.0,30
+spiderman_bnd,Release and promotion,23,75,3.26,2.0,16
+spiderman_bnd,Story and craft,28,326,11.64,2.0,203
+spiderman_bnd,Verdict,60,247,4.12,1.5,49
+spiderman_bnd,Viewing experience,9,24,2.67,2.0,8
