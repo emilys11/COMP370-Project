@@ -279,6 +279,34 @@ movie_topic_engagement.to_csv(
     RESULTS / "movie_topic_engagement.csv"
 )
 
+# Movie-level engagement analysis
+
+movie_engagement = engagement_df.groupby("movie").agg(
+    post_count=("id", "count"),
+    total_engagement=("total_engagement", "sum"),
+    mean_engagement=("total_engagement", "mean"),
+    median_engagement=("total_engagement", "median"),
+    mean_likes=("likes", "mean"),
+    mean_reposts=("reposts", "mean"),
+    mean_replies=("replies", "mean"),
+    mean_quotes=("quotes", "mean"),
+    total_likes=("likes", "sum"),
+    total_reposts=("reposts", "sum"),
+    total_replies=("replies", "sum"),
+    total_quotes=("quotes", "sum")
+).round(2)
+
+movie_engagement = movie_engagement.rename(index={
+    "spiderman_bnd": "Spider-Man",
+    "odyssey": "The Odyssey",
+    "moana": "Moana"
+})
+
+print("\n--- Movie Engagement ---")
+print(movie_engagement.to_string())
+
+movie_engagement.to_csv(RESULTS / "movie_engagement.csv")
+
 # TF-IDF Analysis
 
 def tokenize(text):
@@ -401,4 +429,61 @@ plt.savefig(
     dpi=300,
     bbox_inches="tight"
 )
+plt.close()
+
+# Figure 4: mean and median engagement by movie
+
+movie_engagement_plot = movie_engagement[
+    ["mean_engagement", "median_engagement"]
+].rename(columns={
+    "mean_engagement": "Mean",
+    "median_engagement": "Median"
+})
+
+ax = movie_engagement_plot.plot(
+    kind="bar",
+    figsize=(8, 5)
+)
+
+ax.set_title("Mean and Median Engagement per Post by Movie")
+ax.set_xlabel("Movie")
+ax.set_ylabel("Interactions per post")
+ax.legend()
+ax.grid(axis="y", alpha=0.2)
+ax.set_axisbelow(True)
+
+for bars in ax.containers:
+    ax.bar_label(bars, fmt="%.2f", padding=3, fontsize=8)
+
+plt.xticks(rotation=0)
+plt.tight_layout()
+plt.savefig(FIGURES / "movie_engagement.png", dpi=300, bbox_inches="tight")
+plt.close()
+
+# Figure 5: mean interaction type per post by movie
+
+interaction_plot = movie_engagement[
+    ["mean_likes", "mean_reposts", "mean_replies", "mean_quotes"]
+].rename(columns={
+    "mean_likes": "Likes",
+    "mean_reposts": "Reposts",
+    "mean_replies": "Replies",
+    "mean_quotes": "Quotes"
+})
+
+ax = interaction_plot.plot(
+    kind="bar",
+    figsize=(9, 5)
+)
+
+ax.set_title("Mean Interaction Type per Post by Movie")
+ax.set_xlabel("Movie")
+ax.set_ylabel("Average interactions per post")
+ax.legend(title="Interaction type")
+ax.grid(axis="y", alpha=0.2)
+ax.set_axisbelow(True)
+
+plt.xticks(rotation=0)
+plt.tight_layout()
+plt.savefig(FIGURES / "movie_interaction_types.png", dpi=300, bbox_inches="tight")
 plt.close()

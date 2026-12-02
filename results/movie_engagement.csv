@@ -1,0 +1,4 @@
+movie,post_count,total_engagement,mean_engagement,median_engagement,mean_likes,mean_reposts,mean_replies,mean_quotes,total_likes,total_reposts,total_replies,total_quotes
+Moana,167,1458,8.73,1.0,7.4,0.58,0.71,0.04,1235,97,119,7
+The Odyssey,167,1732,10.37,2.0,8.9,0.75,0.6,0.12,1487,125,100,20
+Spider-Man,167,1517,9.08,2.0,7.44,0.92,0.51,0.22,1242,153,86,36
